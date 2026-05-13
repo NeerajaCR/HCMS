@@ -1,0 +1,19 @@
+appId: com.clinic.homeopathy
+productName: Homeopathy Clinic
+copyright: Copyright © 2026 HomeoClinic
+directories:
+  output: dist
+  buildResources: resources
+files:
+  - from: .
+    filter:
+      - package.json
+      - app
+win:
+  target: nsis
+  icon: renderer/public/icon.png
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+publish: null
