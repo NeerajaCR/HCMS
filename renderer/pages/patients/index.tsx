@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react'
 import Head from 'next/head'
 import Link from 'next/link'
 import Layout from '../../components/Layout'
-import { Search, UserPlus, FileText, PlusCircle } from 'lucide-react'
+import { Search, UserPlus, FileText, PlusCircle, Users } from 'lucide-react'
 
 export default function PatientList() {
   const [patients, setPatients] = useState([])
